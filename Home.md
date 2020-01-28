@@ -5,4 +5,6 @@ We can see the Gitbash application in the following screenshot,where we have cre
 
 We need to add Zenhub for github extension . we can see the zenhub plugin attached to our browser in the following screenshot
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/zenhub%20installation.PNG)
+Creately is a distributed application ,we need to signup and open 'add document',where we can select any uml diagram and the following page appear  
+![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Creatly%20signup.PNG)
 
