@@ -2,3 +2,7 @@ After installing the github desktop ,we should login with our Github Credentials
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Github%20desktop%202.PNG)
 We can see the Gitbash application in the following screenshot,where we have created a Newfile  and performed commit command
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Gitbash%20installation.PNG)
+
+We need to add Zenhub for github extension . we can see the zenhub plugin attached to our browser in the following screenshot
+![](https://github.com/SumanthMedavarapu/sumanth/blob/master/zenhub%20installation.PNG)
+
