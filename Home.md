@@ -30,7 +30,7 @@ In Brackets App,we need to open File>Extension Manager .The following page will 
 
 
 
-Ionic command-line interface (CLI) is used for developing Ionic apps,we can install this interface using npm (i.e,npm install -g cordova ionic
+Ionic command-line interface (CLI) is used for developing Ionic apps,we can install this interface using npm (i.e,npm install -g cordova ionic)
 
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/ionic%20install.PNG)
 
