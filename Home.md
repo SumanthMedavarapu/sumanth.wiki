@@ -14,3 +14,7 @@ it is also a powerful IDE for modern JavaScript development and no additional pl
 
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/WebStorm%20installation.PNG)
 
+Brackets is a modern, open source text editor that understands web design. It is having some special features like Code Hints from a PSD ,Inline Editors and Live Preview.Brackets app will appear as follows
+
+![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Brackets%20installation.PNG)
+
