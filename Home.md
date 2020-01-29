@@ -25,3 +25,16 @@ In Brackets App,we need to open File>Extension Manager .The following page will 
 
 
 
+ionic
+![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/ionic%20install.PNG)
+
+Node
+
+![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/nodejs%202.PNG)
+
+NPM
+
+![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/npm%20installation.PNG)
+
+
+
