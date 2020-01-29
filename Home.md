@@ -16,6 +16,7 @@ it is also a powerful IDE for modern JavaScript development and no additional pl
 
 Brackets is a modern, open source text editor that understands web design. It is having some special features like Code Hints from a PSD ,Inline Editors and Live Preview.Brackets app will appear as follows
 
+
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Brackets%20installation.PNG)
 
 In Brackets App,we need to open File>Extension Manager .The following page will display,where we can install various installations like AngularJS for Brackets,Simple JS Code Hints etc for better experience.
@@ -25,10 +26,12 @@ In Brackets App,we need to open File>Extension Manager .The following page will 
 
 
 
-ionic
+Ionic command-line interface (CLI) is used for developing Ionic apps,we can install this interface using npm (i.e,npm install -g cordova ionic
+
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/ionic%20install.PNG)
 
-Node
+
+Node.js can be used for easily building fast and scalable network applications.it is perfect for data-intensive real-time applications that run across distributed devices.The node.js application will appear as follows
 
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/SumanthMedavarapu-patch-1/nodejs%202.PNG)
 
