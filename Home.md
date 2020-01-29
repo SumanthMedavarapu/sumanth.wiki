@@ -5,6 +5,12 @@ We can see the Gitbash application in the following screenshot,where we have cre
 
 We need to add Zenhub for github extension . we can see the zenhub plugin attached to our browser in the following screenshot
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/zenhub%20installation.PNG)
+
 Creately is a distributed application ,we need to signup and open 'add document',where we can select any uml diagram and the following page appear  
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Creatly%20signup.PNG)
+
+After installation,webstorm application will appear as following screenshot and it  provides full support for  HTML, CSS ,JavaScript as well as for different frameworks such as React and Angular.
+it is also a powerful IDE for modern JavaScript development and no additional plugins are required.
+
+![](https://github.com/SumanthMedavarapu/sumanth/blob/master/WebStorm%20installation.PNG)
 
