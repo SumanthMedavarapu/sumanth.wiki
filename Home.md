@@ -18,7 +18,9 @@ Brackets is a modern, open source text editor that understands web design. It is
 
 ![](https://github.com/SumanthMedavarapu/sumanth/blob/master/Brackets%20installation.PNG)
 
-In Brackets App,we need to open File>Extension Manager .The following page will display,where we can install various installations like AngularJS for Brackets,Simple JS Code Hints etc for better experience
+In Brackets App,we need to open File>Extension Manager .The following page will display,where we can install various installations like AngularJS for Brackets,Simple JS Code Hints etc for better experience.
+
+![](https://github.com/SumanthMedavarapu/sumanth/blob/master/angular%20js%20for%20brackets%20install.PNG)
 
 
 
